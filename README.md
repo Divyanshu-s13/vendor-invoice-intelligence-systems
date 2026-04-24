@@ -2,6 +2,8 @@
 
 **AI-Powered Freight Cost Prediction & Invoice Risk Detection**
 
+![Project Banner](images/image.png)
+
 [![Live App](https://img.shields.io/badge/Live-Streamlit-FF4B4B)](https://mayuresh0711-vendor-invoice-intelligence-system-app-sszyjb.streamlit.app/)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8+-blue)]()
 
@@ -153,7 +155,7 @@ Finance teams spend hours manually reviewing vendor invoices to detect:
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/mayuresh0711/vendor-invoice-intelligence-system.git
+git clone https://github.com/Divyanshu-s13/vendor-invoice-intelligence-system.git
 cd vendor-invoice-intelligence-system
 ```
 
