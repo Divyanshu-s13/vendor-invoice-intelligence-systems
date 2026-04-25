@@ -4,7 +4,7 @@
 
 ![Project Banner](images/image.png)
 
-[![Live App](https://img.shields.io/badge/Live-Streamlit-FF4B4B)](https://mayuresh0711-vendor-invoice-intelligence-system-app-sszyjb.streamlit.app/)
+[![Live App](https://img.shields.io/badge/Live-Streamlit-FF4B4B)](https://vendors-invoice-intelligence-system.streamlit.app/)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8+-blue)]()
 
 ---
