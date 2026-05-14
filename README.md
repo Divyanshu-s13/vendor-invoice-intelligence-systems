@@ -42,7 +42,7 @@ Finance teams spend hours manually reviewing vendor invoices to detect:
 
 ## 🚀 Live Demo
 
-**Try it here:** [https://mayuresh0711-vendor-invoice-intelligence-system-app-sszyjb.streamlit.app/](https://mayuresh0711-vendor-invoice-intelligence-system-app-sszyjb.streamlit.app/)
+**Try it here:** [https://vendors-invoice-intelligence-system.streamlit.app/](https://vendors-invoice-intelligence-system.streamlit.app/)
 
 ### Screenshots
 
